@@ -36,6 +36,7 @@ All 7 tools attach the self-contained SEP-1865 MCP App UI (`ui://wonhere/calcula
 ## Privacy & Disclaimer
 
 - **Zero auth, zero storage:** All tools are stateless, read-only calculations executed in memory. Financial inputs are never stored, logged, or linked to an account.
+- **Support:** support@wonhere.uk
 - **Documentation & privacy policy:** https://wonhere.uk/mcp/
 - **Disclaimer:** Outputs are unofficial, illustrative estimates based on 2026/27 UK rules and public NS&I data. They are not regulated financial, pension, or tax advice. WonHere is not affiliated with NS&I or HMRC.
 
