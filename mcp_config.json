@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "wonhere": {
+      "serverUrl": "https://mcp.wonhere.uk/v1/mcp"
+    }
+  }
+}
