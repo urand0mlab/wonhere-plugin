@@ -7,7 +7,8 @@ description: >-
   £260k Pension Annual Allowance taper, Section 24 landlord tax, High Income
   Child Benefit Charge, UK redundancy pay (£30k tax-free limit, PILON, s.408
   pension sacrifice), UK FIRE and pre-57 ISA bridge / Die With Zero planning,
-  UK mortgage overpayment caps, Overpay Mortgage vs Invest (CRRA hurdle across
+  UK mortgage overpayment caps, UK mortgage product fee vs interest rate
+  comparisons, Overpay Mortgage vs Invest (CRRA hurdle across
   ISA, Bed & ISA, GIA, and SIPP), and NS&I Premium Bonds odds or historical
   UK draw/area winner statistics.
 ---
@@ -23,6 +24,7 @@ Use the bundled `wonhere` remote MCP tools (`https://mcp.wonhere.uk/v1/mcp`) whe
    - `calculate_uk_redundancy`: Statutory pay (£751/wk 2026/27 cap), PILON and holiday pay, £30,000 s.403 tax-free slice, s.408 pension sacrifice, and 3-year Annual Allowance carry-forward.
    - `simulate_uk_fire`: Pre-57 ISA/LISA bridge, SIPP (NMPA), 2026/27 State Pension, Monte Carlo percentiles, 1926-2025 historical crash backtest, and optional Die With Zero solver.
    - `calculate_uk_mortgage_overpayment`: Shrinking 10%/20% annual lender caps, Side-Pot remortgage sweeps, ERC costs, and LTV band unlocks.
+   - `compare_mortgage_fee_vs_rate`: Side-by-side fixed mortgage deals (£0 fee vs £999+ product fee, upfront vs added to loan), true net cost, equivalent £0-fee rates, and exact break-even loan size.
    - `compare_overpay_vs_invest`: Mortgage overpayment vs Pure GIA, Bed & ISA (£20k/£40k), S&S ISA, and SIPP with CRRA risk-adjusted indifference mortgage rate.
    - `lookup_premium_bonds_stats`: Median realistic Premium Bonds return vs Cash ISA and taxed savings at live NS&I rates, plus optional area summary.
    - `query_premium_bonds_data`: Published NS&I £1,000+ winner statistics across UK areas, comparisons, leaderboards, £1m jackpots, monthly draws, and holding-tier insights.
