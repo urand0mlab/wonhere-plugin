@@ -2,13 +2,13 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "wonhere",
   "displayName": "WonHere UK Finance",
-  "version": "1.1.0",
-  "description": "Free 2026/27 UK tax, FIRE retirement, redundancy, mortgage overpayment, and NS&I Premium Bonds calculators with interactive MCP App UI.",
+  "version": "1.32.1",
+  "description": "Free 2026/27 UK tax, FIRE retirement, redundancy, mortgage, low-coupon gilt, April 2027 pensions & IHT, and NS&I Premium Bonds calculators with interactive MCP App UI.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Calculate my 2026/27 UK take-home pay on £115,000 salary and how much pension sacrifice escapes the £100k tax trap",
     "Model retiring at 55 on £36,000/yr net with £200k ISA and £750k SIPP using Die With Zero",
-    "Compare £50,000 in NS&I Premium Bonds vs a 4.5% Cash ISA for a higher-rate taxpayer and show Surrey prize stats"
+    "Estimate UK Inheritance Tax from 6 April 2027 for a couple with an £850k home, £850k savings, and £500k unused DC pension"
   ],
   "author": {
     "name": "WonHere",
@@ -24,6 +24,9 @@
     "pension",
     "mortgage",
     "redundancy",
+    "gilts",
+    "iht",
+    "inheritance-tax",
     "premium-bonds",
     "nsandi",
     "calculator"
