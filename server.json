@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.urand0mlab/wonhere",
+  "title": "WonHere UK Personal Finance",
+  "description": "Free UK tax, FIRE, redundancy, mortgage, gilt, April 2027 IHT & Premium Bonds MCP tools.",
+  "version": "1.32.1",
+  "websiteUrl": "https://wonhere.uk/mcp/",
+  "repository": {
+    "url": "https://github.com/urand0mlab/wonhere-plugin",
+    "source": "github",
+    "id": "1503221787"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.wonhere.uk/v1/mcp"
+    }
+  ]
+}
